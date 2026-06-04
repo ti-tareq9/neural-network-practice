@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated artifacts
+models/*.pth
+models/*.pt
+models/*.ckpt
+data/MNIST/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
