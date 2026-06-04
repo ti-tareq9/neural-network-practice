@@ -1,8 +1,6 @@
-# Neural Network Notebooks Portfolio
+# Neural Network Practice
 
-Cleaned and corrected neural-network notebooks by **Tohidul Islam Tareq, BSc Computer Science and Artificial Intelligence**.
-
-This repository contains separate Jupyter notebooks for classic scikit-learn MLP examples and PyTorch neural-network models. The notebooks were prepared for portfolio/CV use and include fixes for common runtime issues such as missing local folders, deprecated PyTorch arguments, unavailable online datasets, and incorrect model evaluation calls.
+This repository contains separate Jupyter notebooks for classic scikit-learn MLP examples and PyTorch neural-network models.
 
 ## Notebooks
 
